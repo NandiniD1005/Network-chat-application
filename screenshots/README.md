@@ -1,21 +1,20 @@
-# Screenshots
 
-Add your own screenshots here after running the project, then uncomment the
-image lines in the main `README.md`. Suggested captures:
 
-| File name | What to capture |
-|---|---|
-| `server-running.png` | Server window showing it listening and clients joining |
-| `clients-chatting.png` | Two or three client windows exchanging messages |
-| `private-message.png` | `/msg` and `/users` in use |
-| `netstat-established.png` | `netstat -an` showing LISTENING and ESTABLISHED on the port |
-| `wireshark-handshake.png` | Wireshark capture (`tcp.port == 5000`) showing SYN, SYN-ACK, ACK |
-| `tests-passing.png` | Output of `python -m unittest discover -s tests -v` |
-| `two-devices.png` | (optional) Clients on two devices connected to one server |
+## Screenshots
 
-Only include screenshots of things you actually ran.
-![testing](image.png)
-![client1 message](image-1.png)
-![client2 message](image-2.png)
-![server-message](image-3.png)
-![netstat-established](image-4.png)
+**Server running and clients joining**
+
+![Server running](screenshots/server-running.png)
+
+**Client 1 and client 2 exchanging messages**
+
+![Client 1](screenshots/client1-chat.png)
+![Client 2](screenshots/client2-chat.png)
+
+**Socket states with two clients connected (`netstat`)**
+
+![netstat](screenshots/netstat-established.png)
+
+**Automated tests**
+
+![Tests passing](screenshots/tests-passing.png)

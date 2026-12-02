@@ -85,10 +85,13 @@ network-chat-application/
 
 Requires Python 3.8 or newer. No packages to install.
 
+
+
 ```bash
-git clone <your-repository-url>
-cd network-chat-application
+git clone https://github.com/NandiniD1005/Network-chat-application.git
+cd Network-chat-application
 python --version
+
 ```
 
 ## Running the server
@@ -169,10 +172,11 @@ python -m unittest discover -s tests -v
 The graceful-shutdown test uses POSIX signals and is skipped on Windows.
 
 ### Results
-
 | Environment | Result |
 |---|---|
-| window, Python 3.12.3 | 44 tests run, all passed |
+| Windows 11, Python 3.x.x | 44 tests run, 1 skipped (Linux/POSIX-only shutdown test), OK |
+
+
 
 
 ### Manual tests
@@ -207,5 +211,13 @@ This is an educational project, not production software.
 - [Architecture](docs/architecture.md)
 - [Networking concepts](docs/networking_concepts.md)
 - [Manual test plan](docs/manual_test_plan.md)
+
+
+## License
+
+This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+Copyright (c) 2026 Nandini Dhondge 
+Copyright (c) 2026 Kunal Dongare
 
 
